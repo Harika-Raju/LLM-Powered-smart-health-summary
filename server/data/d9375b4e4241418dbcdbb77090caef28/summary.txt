@@ -1,0 +1,13 @@
+### Overview:
+A patient's complete blood count (CBC) revealed abnormal levels of hemoglobin, red cell distribution width, and white blood cells.
+
+### Abnormal findings:
+- Haemoglobin: 9.10 g/dL — Low — Below the normal range of 13.0-17.0 gm/dl
+- Mean Corpuscular Volume (MCV): 85.30 fl — High — Above the normal range of 83.0-95.0fl
+- Total WBC Count: 10,560 /ul — High — Beyond the reference range of 4,000-10,000/ul
+
+### Impression:
+The patient may have anemia and thrombocytopenia, along with potentially abnormal white blood cell distribution.
+
+### Follow-up:
+Further investigations are recommended to determine the cause of these abnormalities.

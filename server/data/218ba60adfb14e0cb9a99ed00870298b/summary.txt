@@ -1,0 +1,10 @@
+Overview: This report shows a high C-Reactive Protein (CRP) level, which indicates inflammation in the body.
+
+Abnormal findings:
+- CRP: 267.8 mg/L (Reference: 0-5 mg/L) — High — Suggests possible infection or inflammation
+
+Impression:
+- The elevated CRP suggests there may be an infection or inflammation that needs further investigation by your healthcare provider.
+
+Follow-up:
+- Your doctor will likely want to perform additional tests and review your symptoms for a proper diagnosis.

@@ -1,0 +1,13 @@
+Overview: This report shows some low levels of blood cells and components, indicating possible anemia and a slightly increased white blood cell count.
+
+Abnormal findings:
+- Haemoglobin: 9.10 gm/dl (Reference: 13.0-17.0 gm/dl) — Low — Indicates potential anemia.
+- Total R.B.C.Count: 3.19 mil/cmm (Reference: 4.5-5.5 mil/cmm) — Low — Suggests possible anemia.
+- Neutrophils: 87.7% (Normal: 40-70%) — High — Indicates a mild increase in white blood cells.
+
+Impression:
+- You have low levels of red blood cells and hemoglobin, which may indicate anemia. The higher neutrophil count is also noted but doesn't usually cause concern unless accompanied by other symptoms.
+
+Follow-up:
+- Please follow up with your doctor for further evaluation and management of anemia.
+- Ensure proper nutrition and hydration to support your health.

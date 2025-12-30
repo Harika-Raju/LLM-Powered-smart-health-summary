@@ -1,0 +1,11 @@
+Overview: The report indicates low hemoglobin and red blood cell counts, along with a high white blood cell count.
+
+Abnormal findings:
+- Hemoglobin: 9.10 gm/dL (Reference: 13.0-17.0 gm/dL) — Low — Indicates anemia.
+- RBC Count: 3.19 mil/cmm (Reference: 4.5-5.5 mil/cmm) — Low — Also indicates anemia.
+- WBC Count: 10,560 /ul (Reference: 4,000-10,000/ul) — High — May indicate infection or other conditions.
+
+Impression:
+- You have low levels of red blood cells and hemoglobin, which can cause fatigue. Your white blood cell count is also elevated, suggesting there might be an ongoing infection or inflammation in your body. We will need to follow up with your doctor for further evaluation and treatment.
+
+Follow-up: Please see your healthcare provider for a detailed discussion about these findings and the necessary steps to manage your condition.

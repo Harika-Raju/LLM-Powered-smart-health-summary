@@ -1,0 +1,14 @@
+[
+  {
+    "question": "what is haemoglobin",
+    "answer": "Haemoglobin refers to the amount of a protein in red blood cells that binds with oxygen and allows for the transportation of oxygen throughout the body. The extracted information indicates that the patient's Haemoglobin level is 9.10 g/dL, which is below the normal range of 13.0-17.0 gm/dl. This low haemoglobin level can indicate anemia."
+  },
+  {
+    "question": "explain in french",
+    "answer": "Bien s\u00fbr, je vais expliquer la situation du patient en fran\u00e7ais.\n\nLe compte sanguin complet de ce patient a r\u00e9v\u00e9l\u00e9 des niveaux abnormally \u00e9lev\u00e9s de l'h\u00e9moglobine et d'un large distributeur rouge cellulaire (WBC), ainsi qu'une augmentation excessive de la quantit\u00e9 totale de globules blancs (WBC).\n\nVoici les d\u00e9tails :\n\n- L'h\u00e9moglobine est \u00e0 9,10 g/dL. C'est un niveau tr\u00e8s bas par rapport au seuil normal de 13,0 \u00e0 17,0 g/dL.\n- La Volume Moyen des Corpuscles Ronds (MCV) est de 85,30 fl. Ce niveau \u00e9lev\u00e9 est sup\u00e9rieur au seuil normal de 83,0 \u00e0 95,0 fl.\n- Le nombre total de globules blancs (WBC) est de 10,560 par microlitre, ce qui d\u00e9passe largement le seuil recommand\u00e9 entre 4,000 et 10,000/\u03bcL.\n\nSelon l'impression clinique pr\u00e9liminaire, il y a une possibilit\u00e9 qu'il soit confront\u00e9 \u00e0 une an\u00e9mie accompagn\u00e9e d'une thrombocytop\u00e9nie. De plus, il pourrait y avoir des anomalies dans la distribution des globules blancs.\n\nIl est recommand\u00e9 de poursuivre les investigations suppl\u00e9mentaires pour d\u00e9terminer la cause sous-jacente de ces anomalies."
+  },
+  {
+    "question": "what about the rdw count",
+    "answer": "Based on the extracted information, there is no specific value provided for Redcell Distribution Width (RDW). The summary mentions a High Mean Corpuscular Distribution Width of 16.5%, but it does not provide an RDW value directly. Without further details, we cannot determine if the RDW count is abnormal or what its exact value is."
+  }
+]

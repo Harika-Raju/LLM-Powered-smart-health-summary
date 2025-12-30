@@ -1,0 +1,12 @@
+Overview: This blood test shows low levels of some key components, indicating possible anemia and a high white cell count.
+
+Abnormal findings:
+- Haemoglobin: 9.10 gm/dl (Reference: 13.0-17.0 gm/dl) — Low — Indicates anemia.
+- Total RBC Count: 3.19 mil/cmm (Reference: 4.5-5.5 mil/cmm) — Low — Suggests low red blood cell count.
+- WBC Count: 10,560 /uL (Reference: 4,000-10,000 /uL) — High — Indicates a higher than normal white blood cell count.
+
+Impression:
+- The results suggest you may have anemia and a possible infection. Further investigation is needed.
+
+Follow-up:
+- A follow-up appointment with your doctor to discuss these findings will be necessary.

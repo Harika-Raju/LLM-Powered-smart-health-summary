@@ -1,0 +1,13 @@
+Overview: This blood test shows some abnormalities, including low hemoglobin and red blood cell counts, as well as a high percentage of neutrophils.
+
+Abnormal findings:
+- Hemoglobin: 9.10 g/dL (Reference: 13.0-17.0 g/dL) — Low — Indicates anemia.
+- Red Blood Cell Count: 3.19 million cells/mcmm (Reference: 4.5-5.5 million cells/mcmm) — Low — May indicate anemia or other blood disorders.
+- Neutrophils: 87.7% (Reference: 40-70%) — High — Suggests possible infection or inflammation.
+
+Impression:
+- You have mild to moderate anemia, possibly due to low iron levels. It is important to discuss with your doctor for further evaluation and treatment options.
+- Your white blood cell count and neutrophil percentage are high, which could indicate an ongoing infection or inflammatory condition. Please consult your physician for a thorough assessment.
+
+Follow-up:
+- Follow up with your healthcare provider for further investigation into the cause of your low hemoglobin levels and elevated neutrophils.

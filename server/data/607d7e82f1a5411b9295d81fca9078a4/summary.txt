@@ -1,0 +1,12 @@
+Overview: This report shows that the patient has low hemoglobin and red blood cell counts, indicating anemia. White blood cells are elevated, with a shift towards neutrophils.
+
+Abnormal findings:
+- Hemoglobin: 9.10 gm/dl (Reference: 13.0-17.0 gm/dl) — Low — This is below the normal range and suggests anemia.
+- Total RBC Count: 3.19 mil/cmm (Reference: 4.5-5.5 mil/cmm) — Low — Indicates a lower than normal number of red blood cells.
+- WBC Count: 10,560 /ul (Reference: 4,000-10,000/ul) — High — Shows an increased white blood cell count.
+
+Impression:
+- The patient has signs of anemia and a higher-than-normal number of white blood cells. Further investigation is needed to determine the cause.
+
+Follow-up:
+- Dr. Bhavesh Chauhan will review these results further and schedule additional tests if necessary.

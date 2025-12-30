@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Haemoglobin Method: Photometric Measurement",
+    "value": "12.7",
+    "unit": "gm/dL"
+  },
+  {
+    "label": "MCV Method: Derived From RBC Histogram",
+    "value": "78.5",
+    "unit": "fL"
+  },
+  {
+    "label": "RDW Method: Derived From RBC Histogram",
+    "value": "14.7",
+    "unit": "%"
+  },
+  {
+    "label": "Total Leucocytes (WBC) Count Method: Coulter Principle",
+    "value": "13300",
+    "unit": "Cells/cumm"
+  },
+  {
+    "label": "Absolute Monocyte Count",
+    "value": "665",
+    "unit": "Cells/cumm"
+  },
+  {
+    "label": "Platelet Count",
+    "value": "490000",
+    "unit": "Cells/cumm"
+  }
+]

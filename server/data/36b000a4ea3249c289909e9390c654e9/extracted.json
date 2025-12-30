@@ -1,0 +1,82 @@
+[
+  {
+    "label": "Haemoglobin",
+    "value": "9.10[L]",
+    "unit": "gm/dl"
+  },
+  {
+    "label": "Total R.B.C.Count",
+    "value": "3.19[L]",
+    "unit": "mil/cmm"
+  },
+  {
+    "label": "Haematocrit(PCV/HCT)",
+    "value": null,
+    "unit": "%"
+  },
+  {
+    "label": "Mean CorpuscularVolume(M.C.V.)",
+    "value": "85.30",
+    "unit": "fl"
+  },
+  {
+    "label": "Mean Corpuscular Hb(M.C.H.)",
+    "value": "28.50",
+    "unit": "Pg"
+  },
+  {
+    "label": "Mean Corpuscular Hb Conc (M.C.H.C.).:IP/6",
+    "value": null,
+    "unit": null
+  },
+  {
+    "label": "RedcellDistributionWidth\uff08R.D.W.-:CV)%",
+    "value": "16.5[H]",
+    "unit": "%"
+  },
+  {
+    "label": "Total W.B.C.Count",
+    "value": "10560[H]",
+    "unit": "/ul"
+  },
+  {
+    "label": "DIFFERENTIALCOUNT:Neutrophils%",
+    "value": "87.7 [H]",
+    "unit": "%"
+  },
+  {
+    "label": "DIFFERENTIALCOUNT:Lymphocytes%",
+    "value": "5.9[L]",
+    "unit": "%"
+  },
+  {
+    "label": "DIFFERENTIALCOUNT:Eosinophils%",
+    "value": "0.7[L]",
+    "unit": "%"
+  },
+  {
+    "label": "DIFFERENTIALCOUNT:Monocytes%",
+    "value": "5.5",
+    "unit": "%"
+  },
+  {
+    "label": "DIFFERENTIALCOUNT:Basophils%",
+    "value": null,
+    "unit": "%"
+  },
+  {
+    "label": "Platelet Count",
+    "value": "370",
+    "unit": "/uL"
+  },
+  {
+    "label": "MPV fL",
+    "value": "9.4",
+    "unit": "fL"
+  },
+  {
+    "label": "IMMATUREPLATELETFRACTION:%",
+    "value": "2.90",
+    "unit": "%"
+  }
+]

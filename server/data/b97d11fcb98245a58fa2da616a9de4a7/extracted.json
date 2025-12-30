@@ -1,0 +1,52 @@
+[
+  {
+    "label": "Haemoglobin",
+    "value": "9.10[L]",
+    "unit": "g/dL"
+  },
+  {
+    "label": "Total R.B.C.Count",
+    "value": "3.19[L]",
+    "unit": "mil/cmm"
+  },
+  {
+    "label": "Haematocrit(PCV/HCT)",
+    "value": null,
+    "unit": "%"
+  },
+  {
+    "label": "Mean CorpuscularVolume(M.C.V.)",
+    "value": "85.30",
+    "unit": "fl"
+  },
+  {
+    "label": "Mean Corpuscular Hb(M.C.H.)",
+    "value": "28.50",
+    "unit": "Pg"
+  },
+  {
+    "label": "RedcellDistributionWidth\uff08R.D.W.-: CV)",
+    "value": "16.5[H]",
+    "unit": "%"
+  },
+  {
+    "label": "Total W.B.C.Count",
+    "value": "10560[H]",
+    "unit": "/ul"
+  },
+  {
+    "label": "DIFFERENTIALCOUNT:",
+    "value": null,
+    "unit": "%"
+  },
+  {
+    "label": "Neutrophils (abs)",
+    "value": "9261.12[H]",
+    "unit": "/uL"
+  },
+  {
+    "label": "Lymphocytes (abs)",
+    "value": "623.04[L]",
+    "unit": "/uL"
+  }
+]

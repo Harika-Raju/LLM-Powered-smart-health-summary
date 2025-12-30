@@ -1,0 +1,117 @@
+[
+  {
+    "label": "Haemoglobin",
+    "value": "9.10[L]",
+    "unit": "gm/dl"
+  },
+  {
+    "label": "Total R.B.C.Count",
+    "value": "3.19[L]",
+    "unit": "mil/cmm"
+  },
+  {
+    "label": "Haematocrit(PCV/HCT)",
+    "value": null,
+    "unit": "%"
+  },
+  {
+    "label": "Mean CorpuscularVolume(M.C.V.)",
+    "value": "85.30",
+    "unit": "fl"
+  },
+  {
+    "label": "Mean Corpuscular Hb(M.C.H.)",
+    "value": "28.50",
+    "unit": "Pg"
+  },
+  {
+    "label": "Mean Corpuscular Hb Conc (M.C.H.C.)",
+    "value": null,
+    "unit": "Ip/6"
+  },
+  {
+    "label": "RedcellDistributionWidth\uff08R.D.W.-: CV)",
+    "value": "16.5[H]",
+    "unit": "%"
+  },
+  {
+    "label": "Total W.B.C.Count",
+    "value": "10560[H]",
+    "unit": "/ul"
+  },
+  {
+    "label": "DIFFERENTIALCOUNT:",
+    "value": null,
+    "unit": "%"
+  },
+  {
+    "label": "Neutrophils",
+    "value": "87.7 [H]",
+    "unit": "%"
+  },
+  {
+    "label": "Lymphocytes",
+    "value": "5.9[L]",
+    "unit": "%"
+  },
+  {
+    "label": "Eosinophils",
+    "value": "0.7[L]",
+    "unit": "%"
+  },
+  {
+    "label": "Monocytes",
+    "value": "5.5",
+    "unit": "%"
+  },
+  {
+    "label": "Basophils",
+    "value": null,
+    "unit": "%"
+  },
+  {
+    "label": "PLATELETS",
+    "value": null,
+    "unit": "/uL"
+  },
+  {
+    "label": "Platelet Count",
+    "value": "370",
+    "unit": "/uL"
+  },
+  {
+    "label": "MPV",
+    "value": "9.4",
+    "unit": "fL"
+  },
+  {
+    "label": "IMMATUREPLATELETFRACTION:",
+    "value": "2.90",
+    "unit": "%"
+  },
+  {
+    "label": "Absolutneutrophils (abs)",
+    "value": "9261.12[H]",
+    "unit": "/uL"
+  },
+  {
+    "label": "Absolut Lymphocytes (abs)",
+    "value": "623.04[L]",
+    "unit": "/uL"
+  },
+  {
+    "label": "Absolut Eosinophils (abs)",
+    "value": "73.92",
+    "unit": "/uL"
+  },
+  {
+    "label": "Absolut Monocytes (abs)",
+    "value": "580.80",
+    "unit": "/uL"
+  },
+  {
+    "label": "Absolut Basophils (abs)",
+    "value": "21.12",
+    "unit": "/uL"
+  }
+]

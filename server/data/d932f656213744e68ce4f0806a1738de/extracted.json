@@ -1,0 +1,47 @@
+[
+  {
+    "label": "Haemoglobin",
+    "value": "9.10[L]",
+    "unit": "gm/dl"
+  },
+  {
+    "label": "Total R.B.C.Count",
+    "value": "3.19[L]",
+    "unit": "mil/cmm"
+  },
+  {
+    "label": "Mean Corpuscular Volume(M.C.V.)",
+    "value": "85.30",
+    "unit": "fl"
+  },
+  {
+    "label": "RedcellDistributionWidth\uff08R.D.W.-: CV)",
+    "value": "16.5[H]",
+    "unit": "%"
+  },
+  {
+    "label": "Total W.B.C.Count",
+    "value": "10560[H]",
+    "unit": "/ul"
+  },
+  {
+    "label": "Neutrophils (abs)",
+    "value": "9261.12[H]",
+    "unit": "/uL"
+  },
+  {
+    "label": "Lymphocytes (abs)",
+    "value": "623.04[L]",
+    "unit": "/uL"
+  },
+  {
+    "label": "MPV",
+    "value": "9.4",
+    "unit": "fL"
+  },
+  {
+    "label": "IMMATUREPLATELETFRACTION:",
+    "value": "2.90",
+    "unit": "%"
+  }
+]

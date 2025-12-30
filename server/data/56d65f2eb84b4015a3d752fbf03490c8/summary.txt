@@ -1,0 +1,13 @@
+Overview: The blood test shows lower than normal levels of hemoglobin and red blood cells, indicating anemia.
+
+Abnormal findings:
+- Hemoglobin: 9.10 gm/dl (Reference: 13.0-17.0 gm/dl) — Low — Indicates low iron or other nutritional deficiencies.
+- RBC Count: 3.19 mil/cmm (Reference: 4.5-5.5 mil/cmm) — Low — Suggests anemia.
+- RDW-CV: 16.5% (Reference: 11.6-14.6%) — High — Indicates variability in the size of red blood cells.
+
+Impression:
+- You have mild to moderate anemia, which is a condition where your blood has fewer red blood cells than normal or smaller and paler red blood cells that carry less oxygen. This could be due to low iron levels or another cause.
+
+Follow-up:
+- Please consult with your doctor for further evaluation and management of anemia. Possible tests may include checking your iron stores in the body.
+- Ensure you are eating a balanced diet rich in iron, such as leafy greens, red meat, and beans.

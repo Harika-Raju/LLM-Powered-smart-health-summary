@@ -1,0 +1,12 @@
+**Overview:** This report shows a complete blood count (CBC) test results indicating anemia, low total red cell count, and elevated white blood cells, along with normal platelet counts.
+
+**Abnormal findings:**
+- Haemoglobin: 9.10 g/dL (Reference: 13.0-17.0 g/dL) — Low — Suggests mild anemia.
+- Total R.B.C.Count: 3.19 million/cmm (Reference: 4.5-5.5 million/cmm) — Low — Indicates possible microcytic anemia.
+- Mean Corpuscular Hb: 28.50 Pg (Reference: 27.0-32.0 Pg) — Normal
+- Platelet Count: 370/uL (Reference: 150-450/uL) — Low — Suggests thrombocytopenia.
+- Neutrophils: 87.7% (Reference: 40-70%) — High — May indicate inflammation or infection.
+
+**Impression:** Possible microcytic anemia and mild thrombocytopenia. Abnormalities in neutrophil percentage may suggest inflammatory response.
+
+**Follow-up:** Further investigation is recommended to determine the underlying cause of abnormal blood counts, including checking for infectious sources, autoimmune conditions, or chronic diseases.

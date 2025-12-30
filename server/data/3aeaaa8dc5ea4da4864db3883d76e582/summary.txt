@@ -1,0 +1,13 @@
+Overview: This report shows several abnormalities in blood test results, including low hemoglobin and red blood cell counts.
+
+Abnormal findings:
+- Hemoglobin: 9.10 gm/dL (Reference: 13.0-17.0 gm/dL) — Low — Indicates anemia.
+- Total RBC Count: 3.19 million/cmm (Reference: 4.5-5.5 million/cmm) — Low — Also suggests anemia.
+- Red cell distribution width (RDW): 16.5% (Reference: 11.6-14.6%) — High — Shows variation in red blood cell size.
+
+Impression:
+- There are signs of possible anemia, which could be due to low iron levels or other factors. Further investigation is needed.
+
+Follow-up:
+- A repeat blood test may be required after a few weeks to monitor changes.
+- Consider discussing dietary changes and supplements with your doctor to improve hemoglobin levels.

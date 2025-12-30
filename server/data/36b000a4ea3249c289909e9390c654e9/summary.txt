@@ -1,0 +1,11 @@
+**Overview:** This report shows a complete blood count (CBC) test results for a patient, indicating several abnormalities in the red and white blood cell counts.
+
+**Abnormal findings:**
+- **Haemoglobin:** 9.10 g/dL — Low — Indicates potentially low oxygen-carrying capacity of the blood.
+- **Total R.B.C.Count:** 3.19 million/µL — Low — Reflects a reduced number of red blood cells, which can cause fatigue and shortness of breath.
+- **Mean Corpuscular Volume (MCV):** 85.30 fl — High — Suggests smaller than normal red blood cells, which could be indicative of iron deficiency anemia or other conditions affecting small cell volume.
+- **Total W.B.C.Count:** 10,560/µL — High — Elevated white blood cell count can indicate infection, inflammation, or certain types of leukemia.
+
+**Impression:** The patient shows signs of possible anemia with a low haemoglobin level and elevated total white blood cells. Further investigations are needed to determine the cause of these findings.
+
+**Follow-up:** Additional tests such as iron studies, vitamin B12 and folate levels, and possibly imaging studies may be necessary to identify the underlying condition causing these abnormal results.
